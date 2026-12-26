@@ -6,6 +6,19 @@
 <link rel="alternate" hreflang="tr" href="index.html">
 <link rel="icon" href="Emblem.webp">
 <link rel="stylesheet" href="style.css">
+<style>
+.hero-signature{display:flex;flex-direction:column;align-items:center;width:max-content;margin:0 0 24px;font:700 clamp(36px,3vw,44px)/1.14 ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,sans-serif;letter-spacing:-.047em;color:#052958}
+.hero-signature img{width:2.68em;height:auto;display:block}
+@supports (background-clip:text) or (-webkit-background-clip:text){
+.hero-signature span{background:linear-gradient(90deg,#0e5bcc,#052958);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .04em}
+}
+@media(max-width:850px){
+.hero .split{padding-top:30px}
+.hero-signature{margin:0 auto 20px}
+.hero .copy h1{margin-block:17px}
+}
+@media(forced-colors:active){.hero-signature span{color:CanvasText}}
+</style>
 <script src="site.js" defer></script><body id="home" tabindex="-1">
 
 
@@ -24,7 +37,9 @@
  
 <section class="hero">
 <div class="wrap split">
-<div class="copy"><small>Apartment management</small>
+<div class="copy">
+<div class="hero-signature"><img src="BinaCepMark.webp" width="1683" height="935" alt=""><span>BinaCep</span></div>
+<small>Apartment management</small>
 <h1>Your building,<br><em>in your pocket.</em></h1>
 <p>Track dues, share updates and manage requests. One app for managers, owners and tenants.</p>
 <div class="ctas"><a class="btn" href="#features">Explore features<svg aria-hidden="true" viewBox="0 0 24 24">
